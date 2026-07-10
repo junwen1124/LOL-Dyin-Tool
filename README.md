@@ -1,6 +1,6 @@
 # LOL瘤子工具
 
-> 📺 宣传视频：[解决了英雄联盟不能看广告复活的问题](https://www.douyin.com/video/amsiXhiuaCU)
+> 📺 宣传视频：[解决了英雄联盟不能看广告复活的问题](https://v.douyin.com/idts5yFaRlE/)
 
 英雄联盟死亡时自动刷抖音的桌面工具。通过读取 LOL 游戏 API 实时监测玩家生命值，死亡时自动最小化游戏窗口并切换到抖音，复活后自动切回游戏。
 
@@ -29,25 +29,31 @@
 
 ## 快速开始
 
-### 环境要求
+### 方式一：直接下载 EXE（推荐）
+
+前往 [Releases](https://github.com/junwen1124/LOL-Dyin-Tool/releases) 下载 `LOL瘤子工具.exe`，双击即可运行，无需安装 Python 环境。
+
+### 方式二：命令行运行
+
+#### 环境要求
 
 - Windows 10/11
 - Python 3.8+
 - 英雄联盟客户端（需在游戏中开启"游戏 API"）
 
-### 安装依赖
+#### 安装依赖
 
 ```bash
 pip install requests keyboard
 ```
 
-### 运行
+#### 运行
 
 ```bash
 python lol_death_switch.py
 ```
 
-### 打包为 EXE
+### 自行打包（可选）
 
 ```bash
 pip install pyinstaller
